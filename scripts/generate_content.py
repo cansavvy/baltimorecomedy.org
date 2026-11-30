@@ -1236,6 +1236,20 @@ def fetch_status_overrides(url: str) -> dict:
         f"  [status] loaded {len(by_key)} status override(s) and "
         f"{len(new_rows)} row(s) not on the main list"
     )
+    if not by_key and not new_rows:
+        # A private sheet doesn't error out: Google answers with its sign-in
+        # page, which has no "Status" column, so nothing gets applied. Say so
+        # loudly in the Actions log instead of failing silently.
+        print(
+            "[status] WARNING: read 0 rows from the status sheet. If the "
+            "sheet isn't shared as 'Anyone with the link -> Viewer', Google "
+            "returns a sign-in page instead of the data and none of the "
+            "status changes (ended mics, moved mics, new mics) are applied.",
+            file=sys.stderr,
+        )
+    else:
+        print(f"[status] applied status sheet: {len(by_key)} updates, "
+              f"{len(new_rows)} new mics", file=sys.stderr)
     return {"by_key": by_key, "new": new_rows}
 
 
