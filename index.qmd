@@ -12,13 +12,9 @@ page-layout: full
 <div class="gold-rule"></div>
 
 <div class="cta-row">
-  <a class="cta-button filled" href="shows.qmd">See Upcoming Shows</a>
-  <a class="cta-button" href="comedians.qmd">Find a Comedian</a>
-</div>
-
-<div class="cta-row">
-  <a class="cta-button" href="https://www.eventbrite.com/o/baltimore-comedyorg-122013846809" target="_blank" rel="noopener">🎟️ Our Shows on Eventbrite</a>
-  <a class="cta-button" href="https://www.instagram.com/baltimore_comedy_org/" target="_blank" rel="noopener">📸 Follow @baltimore_comedy_org</a>
+  <a class="cta-button" href="comedians.qmd">🎤 Find Comedians</a>
+  <a class="cta-button" href="https://www.eventbrite.com/o/baltimore-comedyorg-122013846809" target="_blank" rel="noopener">🎟️ Eventbrite</a>
+  <a class="cta-button" href="https://www.instagram.com/baltimore_comedy_org/" target="_blank" rel="noopener">📸 Instagram</a>
 </div>
 :::
 
