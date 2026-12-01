@@ -82,7 +82,7 @@ of Baltimore.
 
 ---
 
-#### Who is doing this? 
+**Who is doing this?**
 
 Candace (Candy) Savonen (candyscomedybaltimore@gmail.com) is the creator of BaltimoreComedy.org. She has run training programs, written grants, and is a working comedian. She has witnessed who gets stage time and who quietly stops showing up. Off stage, she is a data engineer and has built online courses for a living. She created and maintains OTTR (the course building tool). She has extensive experience in the non profit education space and has developed courses for the ITCR Training Network and Alex's Lemonade Stand Foundation, and worked on the curriculum at DataTrail, a Baltimore nonprofit that teaches data science to city youth. She also built and runs the BaltimoreComedy.org website. 
 ---

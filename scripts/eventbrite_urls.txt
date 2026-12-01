@@ -35,3 +35,6 @@ https://www.eventbrite.com/o/52066742663
 https://www.eventbrite.com/o/72313162423
 # Broken Diamond Comedy (Comedy Club Takeovers at Timbuktu in Hanover, Annapolis)
 https://www.eventbrite.com/o/13757632993
+
+# Baltimore Comedy .org (our own page)
+https://www.eventbrite.com/o/baltimore-comedyorg-122013846809
