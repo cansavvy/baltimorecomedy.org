@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://baltimorecomedy.org/submit.html</loc>
+<<<<<<< HEAD
     <lastmod>2026-08-04T13:05:25.298Z</lastmod>
   </url>
   <url>
@@ -39,5 +40,44 @@
   <url>
     <loc>https://baltimorecomedy.org/shows.html</loc>
     <lastmod>2026-11-19T02:25:32.135Z</lastmod>
+=======
+    <lastmod>2026-12-01T19:21:00.803Z</lastmod>
+  </url>
+  <url>
+    <loc>https://baltimorecomedy.org/privacypolicy.html</loc>
+    <lastmod>2026-12-01T19:21:00.802Z</lastmod>
+  </url>
+  <url>
+    <loc>https://baltimorecomedy.org/open-mics.html</loc>
+    <lastmod>2026-12-01T19:21:00.802Z</lastmod>
+  </url>
+  <url>
+    <loc>https://baltimorecomedy.org/map.html</loc>
+    <lastmod>2026-12-01T19:21:00.802Z</lastmod>
+  </url>
+  <url>
+    <loc>https://baltimorecomedy.org/comedians.html</loc>
+    <lastmod>2026-12-01T19:21:00.796Z</lastmod>
+  </url>
+  <url>
+    <loc>https://baltimorecomedy.org/about.html</loc>
+    <lastmod>2026-12-01T19:21:00.795Z</lastmod>
+  </url>
+  <url>
+    <loc>https://baltimorecomedy.org/index.html</loc>
+    <lastmod>2026-12-01T19:21:00.802Z</lastmod>
+  </url>
+  <url>
+    <loc>https://baltimorecomedy.org/media.html</loc>
+    <lastmod>2026-12-01T19:21:00.802Z</lastmod>
+  </url>
+  <url>
+    <loc>https://baltimorecomedy.org/openmics-map.html</loc>
+    <lastmod>2026-12-01T19:21:00.802Z</lastmod>
+  </url>
+  <url>
+    <loc>https://baltimorecomedy.org/shows.html</loc>
+    <lastmod>2026-12-01T19:21:00.803Z</lastmod>
+>>>>>>> origin/main
   </url>
 </urlset>
