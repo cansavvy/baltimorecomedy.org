@@ -1,13 +1,14 @@
 ---
-title: "Comedy education"
+title: "Courses, Classes & Books"
 subtitle: "Recommended training and reading for stand-up comedians"
 ---
 
 ::: {.aside-note}
-**Free** means no cost to you (some are only
+A starting list of classes for writing jokes, making comedy more inclusive,
+and handling the business side. **Free** means no cost to you (some are only
 open to certain groups). **Paid** prices are what each program listed as of
 December 2026 — click through for current dates and prices. Know a class
-that belongs here? [DM us on instagram](https://www.instagram.com/baltimore_comedy_org/).
+that belongs here? [Tell us](https://www.instagram.com/baltimore_comedy_org/).
 :::
 
 <!--
@@ -22,11 +23,8 @@ this order: Course | Free or paid | What it covers | Link.
 | **Stand Up Comedy Level 1** — Baltimore Improv Group (BIG) | Paid · $265 · scholarships available | Joke writing, delivery, stage presence, finding your voice and how to book shows, ending in a student showcase at a real comedy club. BIG offers Diverse Voices and Financial Hardship scholarships. | [bigimprov.org/classes](https://bigimprov.org/classes) |
 | **Stand Up Comedy 2.0** — BIG | Paid · $265 · scholarships available | For comics who've done Level 1 or already perform: longer sets, your comedic voice, marketing and self-promotion, plus a showcase. | [bigimprov.org/classes](https://bigimprov.org/classes) |
 | **Stand Up Writer's Module** — BIG | Paid · $150 | Four-week writing workshop for all levels: build material, sharpen jokes, experiment. | [bigimprov.org/classes](https://bigimprov.org/classes) |
-| **Diverse Voices scholarships** — BIG | Free or reduced cost | Scholarships to widen the range of voices in Baltimore comedy; apply when signing up for a BIG class. | [bigimprov.org/classes](https://bigimprov.org/classes) |
-| **Mabley Comedy Club** workshops | Paid · sliding scale $25–$50 | A community of practice for emerging comedians, especially Black, queer, gender-expansive and femme folks. Past workshops include Improv for Stand-Up Comedy. | [@mableycomedyclub](https://www.instagram.com/mableycomedyclub/) |
+| **Mabley Comedy Club** workshops | Paid · often sliding scale; check their Instagram for current workshops | A community of practice for emerging comedians, especially Black, queer, gender-expansive and femme folks. Past workshops include Improv for Stand-Up Comedy. | [@mableycomedyclub](https://www.instagram.com/mableycomedyclub/) |
 | **Fundamentals of Improv** — Highwire Improv | Paid · about $225–$249 · scholarships available | Multi-week improv classes ending in a showcase. Not stand-up, but a lot of comics use improv to get looser on stage and better at crowd work. | [Highwire on Eventbrite](https://www.eventbrite.com/o/32042122709) |
-| **Mabley Comedy Club** | Paid · sliding scale $25–$50 | Built for Black, queer, gender-expansive and femme comedians to grow skills, voice and confidence together (see above). | [@mableycomedyclub](https://www.instagram.com/mableycomedyclub/) |
-| **Comedy Bootcamp** — Armed Services Arts Partnership (ASAP) | **Free** for veterans, service members, military family members and caregivers | Free stand-up, improv and storytelling classes; Comedy Bootcamp ends in public shows. Based in the DC area. | [asapasap.org](https://www.asapasap.org/) |
 
 ## Joke writing (online)
 
@@ -40,6 +38,16 @@ this order: Course | Free or paid | What it covers | Link.
 | **Ultimate Joke Writing Guide** — Jared Volle (Udemy) | Paid · Udemy prices vary, often on sale | Self-paced: 12 joke structures with step-by-step writing guides and real examples. | [udemy.com](https://www.udemy.com/course/ultimate-joke-writing-guide-for-writing-stand-up-comedy-jokes/) |
 | **Free stand-up videos & talks** — Class Central | Free | A searchable list of free stand-up comedy videos and talks (mostly YouTube), alongside paid courses. | [classcentral.com](https://classcentral.com/subject/stand-up-comedy) |
 
+## Inclusive comedy
+
+| Course | Free or paid | What it covers | Link |
+|---|---|---|---|
+| **Mabley Comedy Club** | Paid · often sliding scale; check their Instagram for current workshops | Built for Black, queer, gender-expansive and femme comedians to grow skills, voice and confidence together (see above). | [@mableycomedyclub](https://www.instagram.com/mableycomedyclub/) |
+| **Comedy Bootcamp** — Armed Services Arts Partnership (ASAP) | **Free** for veterans, service members, military family members and caregivers | Free stand-up, improv and storytelling classes; Comedy Bootcamp ends in public shows. Based in the DC area. | [asapasap.org](https://www.asapasap.org/) |
+| **Intro to Stand-Up Comedy** — Girls Write Now | **Free** for mentees (youth program) | Writing and performing stand-up with a focus on social impact, studying comedians who use humor around social issues, and a showcase. | [girlswritenow.org](https://girlswritenow.org/courses/fall-2025-intro-to-stand-up-comedy/) |
+| **Comedy Crash Course** — Funny Women | Paid · about £75 | Week-long online course that bills itself as an accessible, inclusive fast track into writing and performing comedy. | [Course page](https://funnywomen.com/eventinfo/comedy-crash-course-10/) |
+| **Diverse Voices scholarships** — BIG | Free or reduced cost | Scholarships to widen the range of voices in Baltimore comedy; apply when signing up for a BIG class. | [bigimprov.org/classes](https://bigimprov.org/classes) |
+
 ## The business side
 
 | Course | Free or paid | What it covers | Link |
@@ -50,6 +58,8 @@ this order: Course | Free or paid | What it covers | Link.
 | **Stand Up Comedy 2.0** — BIG | Paid · $265 | Includes marketing and self-promotion alongside writing (see above). | [bigimprov.org/classes](https://bigimprov.org/classes) |
 
 ## Comedy educators to follow
+
+Free tips, breakdowns and lessons right in your feed.
 
 | Account | Free or paid | What you'll get | Link |
 |---|---|---|---|

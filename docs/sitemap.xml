@@ -2,36 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://baltimorecomedy.org/submit.html</loc>
-<<<<<<< HEAD
     <lastmod>2026-08-04T13:05:25.298Z</lastmod>
-=======
-    <lastmod>2026-12-10T02:30:05.706Z</lastmod>
->>>>>>> origin/main
   </url>
   <url>
     <loc>https://baltimorecomedy.org/privacypolicy.html</loc>
-    <lastmod>2026-12-10T02:30:05.705Z</lastmod>
+    <lastmod>2026-10-21T15:47:17.185Z</lastmod>
   </url>
   <url>
     <loc>https://baltimorecomedy.org/open-mics.html</loc>
-    <lastmod>2026-12-10T02:30:05.705Z</lastmod>
+    <lastmod>2026-11-19T00:42:19.584Z</lastmod>
   </url>
   <url>
     <loc>https://baltimorecomedy.org/map.html</loc>
-    <lastmod>2026-12-10T02:30:05.705Z</lastmod>
+    <lastmod>2026-11-19T00:08:32.521Z</lastmod>
   </url>
   <url>
-<<<<<<< HEAD
     <loc>https://baltimorecomedy.org/courses.html</loc>
-    <lastmod>2026-12-10T18:44:51.063Z</lastmod>
-=======
-    <loc>https://baltimorecomedy.org/comedians.html</loc>
-    <lastmod>2026-12-10T02:30:05.698Z</lastmod>
->>>>>>> origin/main
+    <lastmod>2026-12-10T19:02:30.215Z</lastmod>
   </url>
   <url>
     <loc>https://baltimorecomedy.org/about.html</loc>
-    <lastmod>2026-12-10T02:30:05.697Z</lastmod>
+    <lastmod>2026-12-01T19:17:44.953Z</lastmod>
   </url>
   <url>
     <loc>https://baltimorecomedy.org/comedians.html</loc>
@@ -39,22 +30,18 @@
   </url>
   <url>
     <loc>https://baltimorecomedy.org/index.html</loc>
-    <lastmod>2026-12-10T02:30:05.705Z</lastmod>
+    <lastmod>2026-12-01T19:29:57.102Z</lastmod>
   </url>
   <url>
     <loc>https://baltimorecomedy.org/media.html</loc>
-    <lastmod>2026-12-10T02:30:05.705Z</lastmod>
+    <lastmod>2026-08-04T17:06:14.000Z</lastmod>
   </url>
   <url>
     <loc>https://baltimorecomedy.org/openmics-map.html</loc>
-    <lastmod>2026-12-10T02:30:05.705Z</lastmod>
+    <lastmod>2026-07-30T19:47:57.586Z</lastmod>
   </url>
   <url>
     <loc>https://baltimorecomedy.org/shows.html</loc>
-<<<<<<< HEAD
     <lastmod>2026-11-19T02:25:32.135Z</lastmod>
-=======
-    <lastmod>2026-12-10T02:30:05.706Z</lastmod>
->>>>>>> origin/main
   </url>
 </urlset>
