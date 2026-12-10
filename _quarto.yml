@@ -28,12 +28,16 @@ website:
         text: Shows
       - href: comedians.qmd
         text: Find Comedians
-      - href: open-mics.qmd
-        text: Open Mics
       - href: media.qmd
         text: Media
-      - href: submit.qmd
-        text: Get Listed
+      - text: For Comedians
+        menu:
+          - href: open-mics.qmd
+            text: Open Mics
+          - href: courses.qmd
+            text: Comedy Education
+          - href: submit.qmd
+            text: Get Listed
       - href: about.qmd
         text: About
   page-footer:

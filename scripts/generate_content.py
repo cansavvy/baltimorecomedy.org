@@ -1225,6 +1225,7 @@ def fetch_status_overrides(url: str) -> dict:
             "address": pick_field(row, "Address").strip(),
             "link": pick_field(row, "Host & Links").strip(),
             "notes": pick_field(row, "Sign-up & Notes").strip(),
+            "main_contact": pick_field(row, "Main Contact").strip(),
             "accessibility": pick_field(row, "Accessibility").strip(),
         }
         if override["site_id"]:
@@ -1289,6 +1290,7 @@ def apply_status_overrides(entries: list[dict], status_overrides: dict) -> list[
                 e["occurrences"] = parse_month_occurrences(o["frequency"])
         if o["last_verified"]:
             e["last_verified"] = o["last_verified"]
+        apply_main_contact(e, o.get("main_contact", ""))
         out.append(e)
 
     for o in status_overrides.get("new", []):
@@ -1319,7 +1321,29 @@ def apply_status_overrides(entries: list[dict], status_overrides: dict) -> list[
                 "status": o["status"],
             }
         )
+        apply_main_contact(out[-1], o.get("main_contact", ""))
     return out
+
+
+def apply_main_contact(entry: dict, raw: str) -> None:
+    """Swap in the host from the status sheet's "Main Contact" column.
+
+    Takes an @handle, an Instagram URL or a bare handle. It replaces the
+    secondary contact (the name shown after the venue's Instagram link),
+    which is the host slot in Mo's sheet. Blank leaves the row alone."""
+    raw = (raw or "").strip()
+    if not raw:
+        return
+    url = resolve_openmic_link(raw)
+    m = re.search(r"instagram\.com/([A-Za-z0-9._]+)", url)
+    label = m.group(1) if m else raw.lstrip("@")
+    if m:
+        url = f"https://instagram.com/{label}"  # drops ?hl=en and the like
+    if not entry.get("link"):
+        entry["link"] = url
+        entry["other"], entry["other_link"] = "", ""
+    else:
+        entry["other"], entry["other_link"] = label, url
 
 
 def extract_openmic_entries(

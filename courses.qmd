@@ -1,0 +1,107 @@
+---
+title: "Comedy education"
+subtitle: "Recommended training and reading for stand-up comedians"
+---
+
+::: {.aside-note}
+**Free** means no cost to you (some are only
+open to certain groups). **Paid** prices are what each program listed as of
+December 2026 — click through for current dates and prices. Know a class
+that belongs here? [DM us on instagram](https://www.instagram.com/baltimore_comedy_org/).
+:::
+
+<!--
+To add a course: copy a row into the right table. Keep the columns in
+this order: Course | Free or paid | What it covers | Link.
+-->
+
+## In Baltimore
+
+| Course | Free or paid | What it covers | Link |
+|---|---|---|---|
+| **Stand Up Comedy Level 1** — Baltimore Improv Group (BIG) | Paid · $265 · scholarships available | Joke writing, delivery, stage presence, finding your voice and how to book shows, ending in a student showcase at a real comedy club. BIG offers Diverse Voices and Financial Hardship scholarships. | [bigimprov.org/classes](https://bigimprov.org/classes) |
+| **Stand Up Comedy 2.0** — BIG | Paid · $265 · scholarships available | For comics who've done Level 1 or already perform: longer sets, your comedic voice, marketing and self-promotion, plus a showcase. | [bigimprov.org/classes](https://bigimprov.org/classes) |
+| **Stand Up Writer's Module** — BIG | Paid · $150 | Four-week writing workshop for all levels: build material, sharpen jokes, experiment. | [bigimprov.org/classes](https://bigimprov.org/classes) |
+| **Diverse Voices scholarships** — BIG | Free or reduced cost | Scholarships to widen the range of voices in Baltimore comedy; apply when signing up for a BIG class. | [bigimprov.org/classes](https://bigimprov.org/classes) |
+| **Mabley Comedy Club** workshops | Paid · sliding scale $25–$50 | A community of practice for emerging comedians, especially Black, queer, gender-expansive and femme folks. Past workshops include Improv for Stand-Up Comedy. | [@mableycomedyclub](https://www.instagram.com/mableycomedyclub/) |
+| **Fundamentals of Improv** — Highwire Improv | Paid · about $225–$249 · scholarships available | Multi-week improv classes ending in a showcase. Not stand-up, but a lot of comics use improv to get looser on stage and better at crowd work. | [Highwire on Eventbrite](https://www.eventbrite.com/o/32042122709) |
+| **Mabley Comedy Club** | Paid · sliding scale $25–$50 | Built for Black, queer, gender-expansive and femme comedians to grow skills, voice and confidence together (see above). | [@mableycomedyclub](https://www.instagram.com/mableycomedyclub/) |
+| **Comedy Bootcamp** — Armed Services Arts Partnership (ASAP) | **Free** for veterans, service members, military family members and caregivers | Free stand-up, improv and storytelling classes; Comedy Bootcamp ends in public shows. Based in the DC area. | [asapasap.org](https://www.asapasap.org/) |
+
+## Joke writing (online)
+
+| Course | Free or paid | What it covers | Link |
+|---|---|---|---|
+| **Stand-Up Comedy Writing Level 1** — Gotham Writers Workshop | Paid · about $489 | Ten-week live Zoom workshop: lectures, writing exercises and critique, building to a five-minute set. Also covers marketing yourself. | [writingclasses.com](https://wp.writingclasses.com/courses/stand-up-comedy-writing/) |
+| **Stand-Up Comedy Writing Intensive** — Gotham Writers Workshop | Paid | The basics in one day (NYC) or two days on Zoom: what a joke is, point of view, improving jokes, the audience. | [writingclasses.com](https://wp.writingclasses.com/courses/stand-up-comedy-writing-intensive/) |
+| **Stand-up Comedy Writing** — UCLA Extension | Paid · from $820 | Ten-week course: stand-up history, finding your voice, and writing a 5–7 minute routine with classmate feedback. | [uclaextension.edu](https://www.uclaextension.edu/writing/screenwriting/course/stand-comedy-writing-script-x-4658e) |
+| **Stand-Up Comedy Workshop (Online)** — American Comedy Institute | Paid · about $375 | Group coaching sessions plus two one-on-one private writing sessions. | [CourseHorse listing](https://coursehorse.com/online/classes/performing-arts/acting/comedy/stand-up-comedy/stand-up-comedy-workshop--online-?schedule=6914141) |
+| **Joke Craft for Comics** — Amanda Baker | Paid | Live Zoom joke-writing course. For comics with at least 6 months of stage time. | [Course page](https://www.tickettailor.com/events/amandabaker/2444948) |
+| **Ultimate Joke Writing Guide** — Jared Volle (Udemy) | Paid · Udemy prices vary, often on sale | Self-paced: 12 joke structures with step-by-step writing guides and real examples. | [udemy.com](https://www.udemy.com/course/ultimate-joke-writing-guide-for-writing-stand-up-comedy-jokes/) |
+| **Free stand-up videos & talks** — Class Central | Free | A searchable list of free stand-up comedy videos and talks (mostly YouTube), alongside paid courses. | [classcentral.com](https://classcentral.com/subject/stand-up-comedy) |
+
+## The business side
+
+| Course | Free or paid | What it covers | Link |
+|---|---|---|---|
+| **The Marketing Mic** — Wendy Maybury | Paid · $47 | Five-week online course on social media for comedians: growing an audience and booking gigs. Weekly replays, workbook and Q&A. | [wendymaybury.com](https://wendymaybury.com/store/the-marketing-mic-2025) |
+| **How to Produce a Standup Comedy Show for Fun and Profit** (Udemy) | Paid · Udemy prices vary | Self-producing a show: finding a venue, booking comics and negotiating a deal. | [udemy.com](https://www.udemy.com/course/how-to-produce-a-standup-comedy-show-for-fun-and-profit/) |
+| **Stand-Up Comedy Mastery Program: Going Pro** (Udemy) | Paid · Udemy prices vary | Networking, press kits, getting booked, getting paid as an emcee and producing your own shows. | [udemy.com](https://www.udemy.com/course/stand-up-comedy-mastery-program-going-pro-guide/) |
+| **Stand Up Comedy 2.0** — BIG | Paid · $265 | Includes marketing and self-promotion alongside writing (see above). | [bigimprov.org/classes](https://bigimprov.org/classes) |
+
+## Comedy educators to follow
+
+| Account | Free or paid | What you'll get | Link |
+|---|---|---|---|
+| **No More Funny Business** | Free to follow | Educational posts for comedians. | [@no.more.funny.business](https://www.instagram.com/no.more.funny.business/) |
+| **Londale Theus Jr.** | Free to follow · paid classes | LA comedian and comedy teacher who founded the online school You Got Jokes Academy. His free Comedy Genius newsletter covers joke structure, exercises and technique. | [@londalejr](https://www.instagram.com/londalejr/) · [Newsletter](https://londalejr.substack.com/) |
+| **Christi Somers** | Free to follow | NYC comedian and comedy educator (Comedy Central's Roast Battle) who writes about comedy frameworks on her newsletter. | [@christisomers](https://www.instagram.com/christisomers/) · [Newsletter](https://christisomers.substack.com/) |
+
+## Recommended books
+
+Comedy books turn up used all the time. Click a title to search for a cheap used copy, or try the Baltimore stores and libraries below.
+
+### Joke writing & craft
+
+| Book | Author | Why read it |
+|---|---|---|
+| [**Comedy Writing Secrets**](https://www.thriftbooks.com/browse/?b.search=Comedy+Writing+Secrets+Mel+Helitzer) | Mel Helitzer & Mark Shatz | A classic textbook on how jokes are built and how to write them on purpose. |
+| [**Step by Step to Stand-Up Comedy**](https://www.thriftbooks.com/browse/?b.search=Step+by+Step+to+Stand-Up+Comedy+Greg+Dean) | Greg Dean | Breaks jokes into setups, assumptions and reveals, with exercises for writing punchlines. |
+| [**The Comedy Bible**](https://www.thriftbooks.com/browse/?b.search=The+Comedy+Bible+Judy+Carter) | Judy Carter | A hands-on workbook for finding your material and building a set. |
+| [**Zen and the Art of Stand-Up Comedy**](https://www.thriftbooks.com/browse/?b.search=Zen+and+the+Art+of+Stand-Up+Comedy+Jay+Sankey) | Jay Sankey | Short, practical chapters on writing, performing and the stand-up mindset. |
+| [**The Comic Toolbox**](https://www.thriftbooks.com/browse/?b.search=The+Comic+Toolbox+John+Vorhaus) | John Vorhaus | Tools for coming up with funny ideas; popular with sketch and TV writers too. |
+| [**Poking a Dead Frog**](https://www.thriftbooks.com/browse/?b.search=Poking+a+Dead+Frog+Mike+Sacks) | Mike Sacks | Interviews with comedy writers about how they actually work. |
+
+### Comedians' stories
+
+| Book | Author | Why read it |
+|---|---|---|
+| [**Born Standing Up**](https://www.thriftbooks.com/browse/?b.search=Born+Standing+Up+Steve+Martin) | Steve Martin | Martin's memoir of building his act from magic-shop gigs to arenas. |
+| [**Sick in the Head**](https://www.thriftbooks.com/browse/?b.search=Sick+in+the+Head+Judd+Apatow) | Judd Apatow | Conversations with comedians about writing, bombing and finding a voice. |
+
+### Inclusive comedy & comedy history
+
+| Book | Author | Why read it |
+|---|---|---|
+| [**We Killed: The Rise of Women in American Comedy**](https://www.thriftbooks.com/browse/?b.search=We+Killed%3A+The+Rise+of+Women+in+American+Comedy+Yael+Kohen) | Yael Kohen | Oral history of women in comedy and the barriers they pushed through. |
+| [**Black Comedians on Black Comedy**](https://www.thriftbooks.com/browse/?b.search=Black+Comedians+on+Black+Comedy+Darryl+J.+Littleton) | Darryl J. Littleton | History of Black comedy in America, told through the comedians who made it. |
+| [**I'm Dying Up Here**](https://www.thriftbooks.com/browse/?b.search=I%27m+Dying+Up+Here+William+Knoedelseder) | William Knoedelseder | The 1970s LA stand-up scene, including comics striking to get paid. |
+
+### The business side
+
+| Book | Author | Why read it |
+|---|---|---|
+| [**How to Be a Working Comic**](https://www.thriftbooks.com/browse/?b.search=How+to+Be+a+Working+Comic+Dave+Schwensen) | Dave Schwensen | An insider's guide to the business of a stand-up career. |
+| [**The Business of Comedy**](https://www.thriftbooks.com/browse/?b.search=The+Business+of+Comedy+Mike+Lukas) | Mike Lukas | Booking, branding, organization and professionalism from a working headliner. |
+
+## Where to get books cheap
+
+| Where | Cost | Details | Link |
+|---|---|---|---|
+| **The Book Thing of Baltimore** | **Free** | Every book is free. Volunteer-run warehouse, open one weekend a month (usually the second full weekend). 3001 Vineyard Ln. | [bookthing.org](https://bookthing.org/) |
+| **Normal's Books & Records** | Used | Big used book and record store in Waverly. 425 E 31st St. | [Map](https://www.google.com/maps/search/?api=1&query=Normal%27s+Books+%26+Records+425+E+31st+St+Baltimore) |
+| **The Book Escape** | Used & new | New, used and rare books in Federal Hill; also buys used books. 805 Light St. | [thebookescape.com](https://www.thebookescape.com/) |
+| **Enoch Pratt Free Library** | **Free** | Borrow in person or as e-books/audiobooks with a free Baltimore library card. | [prattlibrary.org](https://www.prattlibrary.org/) |
+| **Baltimore County Public Library** | **Free** | Same deal for county residents. | [bcpl.info](https://www.bcpl.info/) |
+| **ThriftBooks** | Used, online | Cheap used copies shipped to you. | [thriftbooks.com](https://www.thriftbooks.com/) |
+| **Better World Books** | Used, online | Used books online; sales help fund literacy programs. | [betterworldbooks.com](https://www.betterworldbooks.com/) |
