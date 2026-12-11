@@ -14,7 +14,7 @@ website:
   title: ""
   google-analytics: "G-462HTM8M2V"
   site-url: "https://baltimorecomedy.org"
-  description: "Baltimore's finest (and most questionable) comedic talent, all in one place."
+  description: "Baltimore's comedic talent, all in one place."
   navbar:
     background: "#05070d"
     foreground: "#e8dcc3"

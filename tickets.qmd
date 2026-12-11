@@ -1,0 +1,16 @@
+---
+title: "Tickets"
+include-in-header:
+  text: |
+    <meta http-equiv="refresh" content="0; url=https://www.eventbrite.com/e/good-tyts-comedy-show-tickets-2005296642238">
+    <script>window.location.replace("https://www.eventbrite.com/e/good-tyts-comedy-show-tickets-2005296642238");</script>
+---
+
+<!--
+baltimorecomedy.org/tickets sends people straight to the ticket page below.
+To point it at a different show, change the Eventbrite link in all three
+places on this page.
+-->
+
+Taking you to the tickets on Eventbrite…
+If nothing happens, [get your tickets here](https://www.eventbrite.com/e/good-tyts-comedy-show-tickets-2005296642238).
