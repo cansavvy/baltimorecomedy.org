@@ -718,3 +718,15 @@ table.openmic-table a {
   text-align: center;
   margin: 2rem 0;
 }
+
+
+/* Featured show on the home page (flyer + ticket link) */
+.featured-show { text-align: center; margin: 2rem auto 2.5rem; max-width: 560px; }
+.featured-show .tickets-banner {
+  display: inline-block; margin-bottom: 1rem; padding: .5rem 1.25rem;
+  font-weight: 800; letter-spacing: .08em; font-size: 1.25rem;
+  background: #4b0082; color: #fff; border-radius: 999px; text-decoration: none;
+}
+.featured-show .tickets-banner:hover { background: #6a0dad; color: #fff; }
+.featured-show .featured-flyer { width: 100%; height: auto; border-radius: 8px; display: block; }
+.featured-show .cta-button { margin-top: 1rem; }

@@ -18,6 +18,14 @@ page-layout: full
 </div>
 :::
 
+::: {#featured-show .featured-show}
+<a class="tickets-banner" href="tickets.qmd">🎟️ TICKETS ON SALE</a>
+
+<a href="tickets.qmd"><img src="images/good-tyts-comedy-flyer.jpg" alt="Good tYts Comedy, a benefit show by BaltimoreComedy.org for the Youth Empowered Society YES Drop-In Center. Friday, January 22, 2027, 8 PM at Hammer Jokes. Tickets on Eventbrite." class="featured-flyer"></a>
+
+<a class="cta-button filled" href="tickets.qmd">Get tickets: baltimorecomedy.org/tickets</a>
+:::
+
 ::: {#comedy-map .home-map}
 <h3 style="text-align:center; margin-bottom:0.8rem;">Where are the jokes?</h3>
 
