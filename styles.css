@@ -730,3 +730,30 @@ table.openmic-table a {
 .featured-show .tickets-banner:hover { background: #6a0dad; color: #fff; }
 .featured-show .featured-flyer { width: 100%; height: auto; border-radius: 8px; display: block; }
 .featured-show .cta-button { margin-top: 1rem; }
+
+/* ---------- Opportunities page ---------- */
+.opportunity-category {
+  margin-top: 2rem;
+}
+.opportunity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.opportunity-card {
+  border: 1px solid rgba(232, 220, 195, 0.2);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+}
+.opportunity-name {
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+.opportunity-meta {
+  color: #5b7fa6;
+  font-size: 0.95rem;
+  margin: 0.2rem 0 0.5rem;
+}
+.opportunity-description {
+  margin-bottom: 0.75rem;
+}

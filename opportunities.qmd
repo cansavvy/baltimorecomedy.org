@@ -1,0 +1,21 @@
+---
+title: "Opportunities"
+subtitle: "Festivals, gigs, grants and calls for Baltimore comics"
+---
+
+<!--
+This page's list is auto-generated from the "BCO Opportunities" Google
+Sheet via scripts/generate_content.py (see OPPORTUNITIES_CSV_URL). A
+weekly scan adds candidate rows; only rows marked Approved = Yes appear
+here, and rows drop off once their deadline passes. Don't hand-edit —
+see README.md -> "How updates work."
+-->
+
+::: {.aside-note}
+Open calls, festivals, paid gigs, grants and other chances to get up,
+get seen, and get paid, gathered for Baltimore-area comedians. Details
+change, so always confirm with the organizer before you apply or go.
+Know of one we missed? Email candyscomedybaltimore@gmail.com.
+:::
+
+{{< include _generated/opportunities-content.qmd >}}

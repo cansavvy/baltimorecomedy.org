@@ -34,6 +34,8 @@ website:
         menu:
           - href: open-mics.qmd
             text: Open Mics
+          - href: opportunities.qmd
+            text: Opportunities
           - href: courses.qmd
             text: Comedy Education
           - href: submit.qmd
